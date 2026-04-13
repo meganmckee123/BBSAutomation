@@ -1,0 +1,12 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- File: DataLoggingReport/DataLoggingReport.yaml
+- Name: ReportFileName_toShow
+  Id: g=0a1d0daec7247f2e95a860ff6c6f10c0
+  Type: BaseDataVariableType
+  DataType: ResourceUri
+  Value: "0"
+- File: EventLoggingReport/EventLoggingReport.yaml
+- File: Audit_Variables/Audit_Variables.yaml
+- File: MQTT_Variables/MQTT_Variables.yaml

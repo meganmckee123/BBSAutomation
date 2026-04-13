@@ -1,0 +1,13 @@
+Name: Publisher
+Id: g=794404af21cbb63cac01933dc8b6c39e
+Type: FolderType
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable3
+  Type: BaseDataVariableType
+  DataType: Int32

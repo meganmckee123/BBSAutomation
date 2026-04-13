@@ -1,0 +1,8 @@
+Name: DataLoggingReport
+Type: FolderType
+Children:
+- Name: DataLoggerReport_Available
+  Id: g=95c18f09e0468d6232fabacd96828d58
+  Type: BaseDataVariableType
+  DataType: Boolean
+- File: DataLogger_Variables/DataLogger_Variables.yaml

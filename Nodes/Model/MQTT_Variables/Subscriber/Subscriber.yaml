@@ -1,0 +1,13 @@
+Name: Subscriber
+Id: g=24ddc897a1842707cb1db8ee585fa0c6
+Type: FolderType
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable3
+  Type: BaseDataVariableType
+  DataType: Int32

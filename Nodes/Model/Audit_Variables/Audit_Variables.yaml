@@ -1,0 +1,13 @@
+Name: Audit_Variables
+Id: g=f6725fe9736b3fb7bbf2ea185a38d990
+Type: FolderType
+Children:
+- Name: Variable1
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable2
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Variable3
+  Type: BaseDataVariableType
+  DataType: Int32

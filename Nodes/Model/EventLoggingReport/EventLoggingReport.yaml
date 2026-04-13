@@ -1,0 +1,11 @@
+Name: EventLoggingReport
+Type: FolderType
+Children:
+- Name: EventLoggerGridFilter
+  Type: BaseDataVariableType
+  DataType: String
+  Value: "SELECT * FROM \"EventLogger1\""
+- Name: EventLoggerReport_Available
+  Id: g=b5beb3b85b9fb4fe4f156b2ed0627c2f
+  Type: BaseDataVariableType
+  DataType: Boolean

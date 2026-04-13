@@ -1,0 +1,5 @@
+Name: MQTT Variables
+Type: FolderType
+Children:
+- File: Publisher/Publisher.yaml
+- File: Subscriber/Subscriber.yaml

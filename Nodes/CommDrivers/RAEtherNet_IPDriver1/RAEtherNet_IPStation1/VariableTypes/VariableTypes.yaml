@@ -1,0 +1,33 @@
+Name: VariableTypes
+Type: FolderType
+Children:
+- Name: Motor_Properties
+  Id: g=48ab2170456fa257eca8b9c5288f89da
+  Supertype: RAEtherNetIPTagStructure
+  DataType: Motor_Properties
+  ValueRank: Any
+  Children:
+  - Name: Start
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Start"
+  - Name: Stop
+    Type: RAEtherNetIPTag
+    DataType: Boolean
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Stop"
+  - Name: Label
+    Type: RAEtherNetIPTag
+    DataType: String
+    Children:
+    - Name: SymbolName
+      Type: BaseDataVariableType
+      DataType: String
+      Value: "Label"
